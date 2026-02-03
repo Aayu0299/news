@@ -1,0 +1,153 @@
+.topHeader {
+  height: 52px;
+  background-color: #f05232;
+  margin-right: auto;
+  margin-left: auto;
+  width: 100%;
+  z-index: 999;
+  position: fixed !important;
+  top: 0;
+}
+
+.headerContent {
+  position: relative;
+}
+
+.headerContent .navbar-nav .nav-link {
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+  /* font-family: Poppins; */
+}
+
+.headerContent .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+.headerContent .navbar-nav .nav-link.active {
+  color: #ffffff;
+}
+
+.headerContent .navbar-light .navbar-nav .nav-link:focus,
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+/* .headerContent .dropdown_menu .dropdown-item.active,
+.dropdown-item:active {
+  background-color: transparent !important;
+} */
+
+.headerContent .navbar-light .navbar-nav .nav-link:focus,
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ffffff;
+  text-align: center;
+}
+
+/* .headerContent .dropdown-menu.show {
+  display: block;
+  background: transparent !important;
+  border: none !important;
+  text-align: left;
+  margin-left: 130px;
+  margin-top: -14px;
+}
+.headerContent .dropdown-item {
+  color: #ffffff !important;
+} */
+
+.topHeaderWrapper .logoImg {
+  text-align: center !important;
+  margin: 30px 0px;
+  margin-top: 82px;
+  transition: ease-in-out;
+}
+
+.topHeaderWrapper .logoImg img {
+  width: 100%;
+  max-width: 600px;
+}
+
+.headerContent .navbar-light .navbar-nav .active > .nav-link,
+.navbar-light .navbar-nav .nav-link.active,
+.navbar-light .navbar-nav .nav-link.show,
+.navbar-light .navbar-nav .show > .nav-link {
+  color: #ffffff;
+}
+.topHeaderWrapper .logoImgMargin {
+  margin-top: 286px;
+}
+
+.headerContent .navbar-light .navbar-nav .nav-link:focus,
+.navbar-light .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+@media screen and (max-width: 991px) {
+  /* .topHeader.movedHeader{
+    margin-top: 231px;
+  }
+  .topHeader.movedHeader .navbar-collapse.show{
+    margin-top: -314px;
+  } */
+  .navbar > .container {
+    justify-content: center !important;
+    width: 100%;
+    margin: 0;
+    max-width: 991px;
+  }
+  .topHeader {
+    background-color: lightgray;
+  }
+  .topHeader .navbar-toggler {
+    border: none !important;
+  }
+  .topHeader .navbar-toggler:focus {
+    text-decoration: none;
+    outline: none;
+    box-shadow: none;
+  }
+  .topHeader .navbar-collapse {
+    background-color: #f05232;
+    margin-top: 11px;
+  }
+  .topHeader .navbar-nav {
+    justify-content: center;
+    align-items: center;
+  }
+
+  .topHeaderWrapper .logoImg {
+    margin-top: 72px;
+  }
+
+  .topHeaderWrapper .logoImg img {
+    width: 100%;
+    max-width: 500px;
+  }
+  .topHeaderWrapper .logoImgMargin {
+    text-align: center !important;
+    margin-bottom: 30px;
+    margin-top: 310px;
+    transition: ease-in-out;
+  }
+  .topHeaderWrapper .logoImgMargin img {
+    width: 100%;
+    max-width: 500px;
+  }
+  .topHeader .navbar-toggler-icon {
+    width: 2em;
+  }
+  .topHeader .navbar-light .navbar-toggler {
+    font-size: 18px;
+    display: flex;
+    font-weight: 600;
+    justify-content: center;
+    align-items: center;
+    color: #000000;
+  }
+  .topHeader .navbar-light .navbar-toggler img {
+    width: 25px;
+    margin-left: 6px;
+  }
+}

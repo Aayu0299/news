@@ -1,0 +1,200 @@
+.footer {
+  background: #4c4c4c;
+}
+
+.footerBottom {
+  background: #F05232 !important;
+  height: 20px;
+}
+
+.footerContent {
+  padding: 20px 120px;
+}
+
+.signAfricaImg {
+  margin-top: 18px;
+  margin-bottom: 48px;
+}
+
+.signAfricaImg img {
+  width: 100%;
+  max-width: 235px;
+}
+
+.socialIcon img {
+  width: 30px;
+  margin-right: 6px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.signContent {
+  margin: 12px 0px 38px 0px;
+}
+
+.signContent h6 {
+  font-size: 10px;
+  line-height: 16px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.appStoresImg {
+  display: flex;
+  flex-direction: column;
+}
+
+.appStoresImg img {
+  width: 100%;
+  max-width: 153px;
+  margin: -5px -10px;
+}
+
+.linkHeadingWrapper {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.linkHeading {
+  margin-top: 20px;
+}
+
+.linkHeading h6 {
+  font-weight: 500;
+  font-size: 9px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+}
+
+.linkNames {
+  margin-top: 26px;
+}
+
+.linkNames h6 {
+  font-weight: 500;
+  font-size: 9px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.companyImg {
+  margin-top: 30px;
+  display: grid;
+}
+
+.subscribeForm {
+  margin-top: 40px;
+}
+
+.subscribeForm h5 {
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.subscribeForm .form-label {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 4px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+}
+
+.subscribeForm input:focus {
+  box-shadow: none;
+  border-color: #dee6eb;
+}
+
+.subscribeForm button {
+  background: #F05232 !important;
+  border: 1px solid #F05232 !important;
+  border-radius: unset;
+  font-weight: 700;
+  font-size: 10px;
+  line-height: 17px;
+  letter-spacing: -0.19px;
+  color: #ffffff;
+}
+
+.subscribeForm .errorMsg {
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 4px;
+  letter-spacing: -0.19px;
+  color: #F05232;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 400px) {
+  .footerContent {
+    padding: 20px 42px 50px 42px;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+  .footerContent {
+    padding: 20px 60px;
+  }
+}
+
+@media screen and (min-width: 576px) and (max-width: 767px) {
+  .footerContent {
+    padding: 20px 20px;
+  }
+}
+
+@media screen and (min-width: 401px) and (max-width: 575px) {
+  .footerContent {
+    padding: 20px 80px;
+  }
+}
+
+@media (min-width: 1200px) {
+
+  .footer .container,
+  .container-lg,
+  .container-md,
+  .container-sm,
+  .container-xl {
+    max-width: 920px !important;
+  }
+}
+
+@media (min-width: 992px) {
+
+  .footer .container,
+  .container-lg,
+  .container-md,
+  .container-sm {
+    max-width: 840px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .linkHeadingWrapper {
+    display: flex;
+    justify-content: flex-start;
+  }
+}
+
+.linkNames a {
+  text-decoration: none;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 17px;
+  letter-spacing: -0.19px;
+}
+
+.linkNames a h6:hover {
+  color: #F05232;
+}
+
+@media screen and (min-width: 320px) and (max-width: 325px) {
+  .socialIcon img {
+    width: 29px;
+  }
+
+}

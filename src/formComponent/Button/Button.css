@@ -1,0 +1,29 @@
+:root {
+    --danger: #fa626b;
+}
+
+.btn {
+    background-color: #F05232;
+    border: none;
+    border-radius: 4px;
+    color: #ffffff;
+    width: 100%;
+    font-size: 16px;
+    margin-top: 10px;
+    font-weight: 600;
+    height: 40px;
+}
+
+.btn:hover {
+    background-color: #F05232 !important;
+    color: #FFFFFF !important;
+}
+
+.btn:active {
+    background-color: #F05232 !important;
+}
+
+.btn:focus {
+    outline: 0;
+    box-shadow: none !important;
+}
